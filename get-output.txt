@@ -1,0 +1,421 @@
+﻿{
+    "status":  "success",
+    "results":  8,
+    "products":  [
+                     {
+                         "id":  "1a17ecee-94d1-4377-8848-f6a4a1a780a8",
+                         "name":  "Test API Product",
+                         "slug":  "test-api-product-1784993387610",
+                         "description":  "API Desc",
+                         "price":  "12000",
+                         "compareAtPrice":  null,
+                         "sku":  "API-SKU-999",
+                         "barcode":  null,
+                         "stock":  15,
+                         "isApproved":  true,
+                         "isActive":  true,
+                         "storeId":  "58109223-afe4-4b1a-9561-39b8b4e56d48",
+                         "categoryId":  "980746ef-34ce-45c6-88f8-d986aecfc396",
+                         "brandId":  null,
+                         "createdAt":  "2026-07-25T15:29:47.612Z",
+                         "updatedAt":  "2026-07-25T15:29:47.612Z",
+                         "category":  {
+                                          "id":  "980746ef-34ce-45c6-88f8-d986aecfc396",
+                                          "name":  "Mobiles",
+                                          "slug":  "mobiles",
+                                          "description":  null,
+                                          "image":  null,
+                                          "parentId":  null,
+                                          "createdAt":  "2026-07-25T08:28:54.541Z",
+                                          "parent":  null
+                                      },
+                         "brand":  null,
+                         "store":  {
+                                       "id":  "58109223-afe4-4b1a-9561-39b8b4e56d48",
+                                       "ownerId":  "eed43d50-2208-4a6f-8a7f-4c7cdaf7cb90",
+                                       "name":  "Apex Goods Store",
+                                       "slug":  "apex-goods",
+                                       "description":  "Your premier destination for high-end electronics and audio gear.",
+                                       "banner":  "https://images.unsplash.com/photo-1557683316-973673baf926?w=800\u0026h=300\u0026fit=crop",
+                                       "logo":  "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120\u0026h=120\u0026fit=crop",
+                                       "isVerified":  true,
+                                       "rating":  4.8,
+                                       "theme":  null,
+                                       "createdAt":  "2026-07-23T10:37:49.127Z",
+                                       "updatedAt":  "2026-07-23T10:37:49.127Z"
+                                   },
+                         "images":  [
+                                        {
+                                            "id":  "d35d640a-8551-4f75-add5-f2f634357878",
+                                            "productId":  "1a17ecee-94d1-4377-8848-f6a4a1a780a8",
+                                            "url":  "https://example.com/image.jpg",
+                                            "order":  0
+                                        }
+                                    ],
+                         "variants":  [
+
+                                      ],
+                         "reviews":  [
+
+                                     ]
+                     },
+                     {
+                         "id":  "prod-iphone15",
+                         "name":  "iPhone 15 Pro Max (Titanium)",
+                         "slug":  "iphone-15-pro-max-titanium",
+                         "description":  "Experience titanium strength, the groundbreaking A17 Pro chip, a customizable Action button, and a powerful iPhone camera system.",
+                         "price":  139900,
+                         "compareAtPrice":  159900,
+                         "sku":  "IPH15PM-TIT-256",
+                         "barcode":  "190198762512",
+                         "stock":  24,
+                         "isActive":  true,
+                         "isApproved":  true,
+                         "rating":  4.8,
+                         "reviewsCount":  142,
+                         "images":  [
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  0
+                                        },
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  1
+                                        }
+                                    ],
+                         "category":  {
+                                          "name":  "Smartphones",
+                                          "slug":  "smartphones"
+                                      },
+                         "brand":  {
+                                       "name":  "Apple",
+                                       "slug":  "apple"
+                                   },
+                         "store":  {
+                                       "id":  "mock-seller-store-id",
+                                       "name":  "Apex Goods Store"
+                                   },
+                         "variants":  [
+                                          {
+                                              "id":  "var-ip15-black",
+                                              "name":  "Black Titanium",
+                                              "price":  139900,
+                                              "stock":  10,
+                                              "sku":  "IP15-BK-256",
+                                              "options":  {
+                                                              "color":  "Black"
+                                                          }
+                                          },
+                                          {
+                                              "id":  "var-ip15-natural",
+                                              "name":  "Natural Titanium",
+                                              "price":  139900,
+                                              "stock":  14,
+                                              "sku":  "IP15-NAT-256",
+                                              "options":  {
+                                                              "color":  "Natural"
+                                                          }
+                                          }
+                                      ],
+                         "reviews":  [
+                                         {
+                                             "id":  "rev-1",
+                                             "userId":  "usr-1",
+                                             "rating":  5,
+                                             "comment":  "Phenomenal battery life, premium titanium feels lightweight. Best iPhone in years!",
+                                             "createdAt":  "2026-07-15T10:00:00Z"
+                                         },
+                                         {
+                                             "id":  "rev-2",
+                                             "userId":  "usr-2",
+                                             "rating":  4,
+                                             "comment":  "Gets a bit warm under intensive gaming, but the screen and cameras are top-tier.",
+                                             "createdAt":  "2026-07-18T14:30:00Z"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  "prod-macbookpro",
+                         "name":  "MacBook Pro M3 Max 16\"",
+                         "slug":  "macbook-pro-m3-max-16",
+                         "description":  "The ultimate creator laptop. Features the M3 Max chip with a 16-core CPU and 40-core GPU, 48GB Unified Memory, and a brilliant Liquid Retina XDR display.",
+                         "price":  349900,
+                         "compareAtPrice":  399900,
+                         "sku":  "MBP16M3MX-48G-1T",
+                         "barcode":  "190198002931",
+                         "stock":  8,
+                         "isActive":  true,
+                         "isApproved":  true,
+                         "rating":  4.9,
+                         "reviewsCount":  68,
+                         "images":  [
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  0
+                                        },
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  1
+                                        }
+                                    ],
+                         "category":  {
+                                          "name":  "Laptops",
+                                          "slug":  "laptops"
+                                      },
+                         "brand":  {
+                                       "name":  "Apple",
+                                       "slug":  "apple"
+                                   },
+                         "store":  {
+                                       "id":  "mock-seller-store-id",
+                                       "name":  "Apex Goods Store"
+                                   },
+                         "variants":  [
+                                          {
+                                              "id":  "var-mbp-spaceblack",
+                                              "name":  "Space Black",
+                                              "price":  349900,
+                                              "stock":  5,
+                                              "sku":  "MBP-SB-1T",
+                                              "options":  {
+                                                              "color":  "Space Black"
+                                                          }
+                                          },
+                                          {
+                                              "id":  "var-mbp-silver",
+                                              "name":  "Silver",
+                                              "price":  349900,
+                                              "stock":  3,
+                                              "sku":  "MBP-SL-1T",
+                                              "options":  {
+                                                              "color":  "Silver"
+                                                          }
+                                          }
+                                      ],
+                         "reviews":  [
+                                         {
+                                             "id":  "rev-3",
+                                             "userId":  "usr-3",
+                                             "rating":  5,
+                                             "comment":  "Compiles projects in seconds. Visuals are breathtaking. High price but worth every penny.",
+                                             "createdAt":  "2026-07-20T08:15:00Z"
+                                         }
+                                     ]
+                     },
+                     {
+                         "id":  "prod-sonych720n",
+                         "name":  "Sony WH-CH720N Noise Cancel Headphones",
+                         "slug":  "sony-wh-ch720n-noise-cancel-headphones",
+                         "description":  "Enjoy digital noise cancellation, comfortable wireless lightweight headband frame design, and up to 35 hours of non-stop battery life.",
+                         "price":  9990,
+                         "compareAtPrice":  14990,
+                         "sku":  "SON-CH720-ANC",
+                         "barcode":  "490552434510",
+                         "stock":  50,
+                         "isActive":  true,
+                         "isApproved":  true,
+                         "rating":  4.3,
+                         "reviewsCount":  312,
+                         "images":  [
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  0
+                                        },
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  1
+                                        }
+                                    ],
+                         "category":  {
+                                          "name":  "Audio",
+                                          "slug":  "audio"
+                                      },
+                         "brand":  {
+                                       "name":  "Sony",
+                                       "slug":  "sony"
+                                   },
+                         "store":  {
+                                       "id":  "mock-seller-store-id",
+                                       "name":  "Apex Goods Store"
+                                   },
+                         "variants":  [
+                                          {
+                                              "id":  "var-sony-black",
+                                              "name":  "Black",
+                                              "price":  9990,
+                                              "stock":  30,
+                                              "sku":  "WH-CH720-BK",
+                                              "options":  {
+                                                              "color":  "Black"
+                                                          }
+                                          },
+                                          {
+                                              "id":  "var-sony-blue",
+                                              "name":  "Blue",
+                                              "price":  9990,
+                                              "stock":  20,
+                                              "sku":  "WH-CH720-BL",
+                                              "options":  {
+                                                              "color":  "Blue"
+                                                          }
+                                          }
+                                      ],
+                         "reviews":  [
+
+                                     ]
+                     },
+                     {
+                         "id":  "prod-rogally",
+                         "name":  "ASUS ROG Ally (AMD Z1 Extreme)",
+                         "slug":  "asus-rog-ally-amd-z1-extreme",
+                         "description":  "Play all your favorite Windows games anywhere with this handheld console featuring an AMD Ryzen Z1 Extreme processor and 120Hz Full HD screen.",
+                         "price":  59990,
+                         "compareAtPrice":  79990,
+                         "sku":  "ASU-ROG-ALLY-Z1E",
+                         "barcode":  "471108197723",
+                         "stock":  12,
+                         "isActive":  true,
+                         "isApproved":  true,
+                         "rating":  4.5,
+                         "reviewsCount":  220,
+                         "images":  [
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1605901309584-818e25960a8f?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  0
+                                        }
+                                    ],
+                         "category":  {
+                                          "name":  "Gaming",
+                                          "slug":  "gaming"
+                                      },
+                         "brand":  {
+                                       "name":  "ASUS",
+                                       "slug":  "asus"
+                                   },
+                         "store":  {
+                                       "id":  "mock-seller-store-id2",
+                                       "name":  "Nova Gaming Hub"
+                                   },
+                         "variants":  [
+
+                                      ],
+                         "reviews":  [
+
+                                     ]
+                     },
+                     {
+                         "id":  "prod-samsung-gw6",
+                         "name":  "Samsung Galaxy Watch 6 Classic LTE",
+                         "slug":  "samsung-galaxy-watch-6-classic-lte",
+                         "description":  "Classic design meets smart functionality. Rotating bezel navigation, advanced health tracking, LTE connectivity and 47mm display.",
+                         "price":  36999,
+                         "compareAtPrice":  41999,
+                         "sku":  "SS-GW6-LTE-47",
+                         "stock":  20,
+                         "isActive":  true,
+                         "isApproved":  true,
+                         "rating":  4.5,
+                         "reviewsCount":  64,
+                         "images":  [
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  0
+                                        }
+                                    ],
+                         "category":  {
+                                          "name":  "Wearables",
+                                          "slug":  "wearables"
+                                      },
+                         "brand":  {
+                                       "name":  "Samsung",
+                                       "slug":  "samsung"
+                                   },
+                         "store":  {
+                                       "id":  "mock-seller-store-id",
+                                       "name":  "Apex Goods Store"
+                                   },
+                         "variants":  [
+
+                                      ],
+                         "reviews":  [
+
+                                     ]
+                     },
+                     {
+                         "id":  "prod-airpods-pro2",
+                         "name":  "Apple AirPods Pro 2nd Gen USB-C",
+                         "slug":  "apple-airpods-pro-2nd-gen-usb-c",
+                         "description":  "Active Noise Cancellation, Transparency mode, Adaptive Audio, Personalized Spatial Audio, and up to 30 hours total listening time.",
+                         "price":  24900,
+                         "compareAtPrice":  26900,
+                         "sku":  "AP-AIRPODSPRO2-USBC",
+                         "stock":  28,
+                         "isActive":  true,
+                         "isApproved":  true,
+                         "rating":  4.9,
+                         "reviewsCount":  214,
+                         "images":  [
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  0
+                                        }
+                                    ],
+                         "category":  {
+                                          "name":  "Audio",
+                                          "slug":  "audio"
+                                      },
+                         "brand":  {
+                                       "name":  "Apple",
+                                       "slug":  "apple"
+                                   },
+                         "store":  {
+                                       "id":  "mock-seller-store-id",
+                                       "name":  "Apex Goods Store"
+                                   },
+                         "variants":  [
+
+                                      ],
+                         "reviews":  [
+
+                                     ]
+                     },
+                     {
+                         "id":  "prod-dji-mini4pro",
+                         "name":  "DJI Mini 4 Pro Drone — Fly More Combo",
+                         "slug":  "dji-mini-4-pro-fly-more-combo",
+                         "description":  "Under 249g. 4K/60fps ProRes video, 20km transmission range, omnidirectional obstacle sensing and 34-min max flight per battery.",
+                         "price":  89900,
+                         "compareAtPrice":  99900,
+                         "sku":  "DJI-MINI4-FMC",
+                         "stock":  5,
+                         "isActive":  true,
+                         "isApproved":  true,
+                         "rating":  4.7,
+                         "reviewsCount":  29,
+                         "images":  [
+                                        {
+                                            "url":  "https://images.unsplash.com/photo-1508444845599-5c89863b1c44?w=600\u0026auto=format\u0026fit=crop\u0026q=80",
+                                            "order":  0
+                                        }
+                                    ],
+                         "category":  {
+                                          "name":  "Cameras",
+                                          "slug":  "cameras"
+                                      },
+                         "brand":  {
+                                       "name":  "DJI",
+                                       "slug":  "dji"
+                                   },
+                         "store":  {
+                                       "id":  "mock-seller-store-id",
+                                       "name":  "Apex Goods Store"
+                                   },
+                         "variants":  [
+
+                                      ],
+                         "reviews":  [
+
+                                     ]
+                     }
+                 ]
+}

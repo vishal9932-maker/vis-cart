@@ -1,0 +1,23 @@
+﻿2026-07-23 20:31:32 | 56 | C:\Users\vishal6385\.gemini\antigravity\annotations\576ea6d7-6ef9-481e-ba1e-f023c8d3c279.pbtxt
+2026-07-23 20:20:16 | 11418 | C:\Users\vishal6385\.gemini\antigravity\brain\576ea6d7-6ef9-481e-ba1e-f023c8d3c279\search_autocomplete_demo_1784818206153.webp
+2026-07-23 20:20:16 | 251 | C:\Users\vishal6385\.gemini\antigravity\browser_recordings\576ea6d7-6ef9-481e-ba1e-f023c8d3c279\metadata.json
+2026-07-23 20:43:45 | 3063969 | C:\Users\vishal6385\.gemini\antigravity\conversations\576ea6d7-6ef9-481e-ba1e-f023c8d3c279.pb
+2026-07-23 20:04:05 | 414618 | C:\Users\vishal6385\.gemini\antigravity\conversations\5b9bf082-60b5-4a3c-8c7f-616fffd9187c.pb
+2026-07-23 20:43:45 | 2823973 | C:\Users\vishal6385\.gemini\antigravity\implicit\cdf8214c-81bc-4165-874f-c9bef27c9697.pb
+2026-07-23 20:07:17 | 1315 | C:\Users\vishal6385\.ollama\cache\model-recommendations.json
+2026-07-23 20:39:07 | 13540 | C:\Users\vishal6385\Desktop\vis web\desktop_png_paths.txt
+2026-07-23 20:39:21 | 6772 | C:\Users\vishal6385\Desktop\vis web\desktop_png_paths_utf8.txt
+2026-07-23 20:35:25 | 266 | C:\Users\vishal6385\Desktop\vis web\image_paths.txt
+2026-07-23 20:35:39 | 135 | C:\Users\vishal6385\Desktop\vis web\image_paths_utf8.txt
+2026-07-23 20:43:51 | 889 | C:\Users\vishal6385\Desktop\vis web\recent_files.txt
+2026-07-23 20:43:38 | 287 | C:\Users\vishal6385\Desktop\vis web\temp_image_search.txt
+2026-07-23 20:15:40 | 6319 | C:\Users\vishal6385\Desktop\vis web\backend\src\controllers\searchController.ts
+2026-07-23 20:23:47 | 251 | C:\Users\vishal6385\Desktop\vis web\frontend\next-env.d.ts
+2026-07-23 20:17:21 | 8293 | C:\Users\vishal6385\Desktop\vis web\frontend\src\app\globals.css
+2026-07-23 20:30:53 | 49409 | C:\Users\vishal6385\Desktop\vis web\frontend\src\components\Header.tsx
+2026-07-23 20:17:02 | 31756 | C:\Users\vishal6385\Desktop\vis web\frontend\src\components\SearchAutocomplete.tsx
+2026-07-23 20:03:41 | 1140 | C:\Users\vishal6385\OneDrive\Personal Vault.lnk
+2026-07-23 20:35:14 | 3172 | C:\Users\vishal6385\Pictures\oppo reno 16.webp
+2026-07-23 20:05:52 | 287810 | C:\Users\vishal6385\Pictures\Screenshots\Screenshot 2026-07-23 200551.png
+2026-07-23 20:06:23 | 310757 | C:\Users\vishal6385\Pictures\Screenshots\Screenshot 2026-07-23 200623.png
+2026-07-23 20:27:10 | 101562 | C:\Users\vishal6385\Pictures\Screenshots\Screenshot 2026-07-23 202710.png

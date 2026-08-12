@@ -1,0 +1,192 @@
+Users in DB:
+[
+  {
+    "id": "074d45de-b104-43e9-92cb-a3ce0aa394e9",
+    "email": "admin@viscart.com",
+    "password": "$2b$10$3NDOhMn71pk/3bbU8hloXeZK9ew77.2IQEQadxGXgYkc.yxB5KqZy",
+    "phone": null,
+    "role": "SUPERADMIN",
+    "avatar": null,
+    "isActive": true,
+    "isEmailVerified": true,
+    "twoFactorSecret": null,
+    "is2faEnabled": false,
+    "createdAt": "2026-07-25T15:32:43.634Z",
+    "updatedAt": "2026-07-25T15:32:43.634Z",
+    "profile": {
+      "id": "ceada59e-6ef9-44a3-8380-273a330d4cf5",
+      "userId": "074d45de-b104-43e9-92cb-a3ce0aa394e9",
+      "firstName": "Nova",
+      "lastName": "Admin",
+      "walletBalance": "0",
+      "loyaltyPoints": 0,
+      "referralCode": "8c5f82ff-8f57-40da-bcb1-27a87ef76cf9",
+      "referredBy": null
+    }
+  },
+  {
+    "id": "04d23c4e-4115-45f6-b40c-2cc6ba2ebe92",
+    "email": "seller@viscart.com",
+    "password": "$2b$10$ZTjoOdGXvsKrH5F/XLMA3.W0vvjhE2esSYAhhIhytu.zhFp.1344O",
+    "phone": null,
+    "role": "SELLER",
+    "avatar": null,
+    "isActive": true,
+    "isEmailVerified": true,
+    "twoFactorSecret": null,
+    "is2faEnabled": false,
+    "createdAt": "2026-07-25T15:32:43.646Z",
+    "updatedAt": "2026-07-25T15:32:43.646Z",
+    "profile": {
+      "id": "c31b0da0-3682-43ac-89a7-85e9ffdcf6f6",
+      "userId": "04d23c4e-4115-45f6-b40c-2cc6ba2ebe92",
+      "firstName": "Apex",
+      "lastName": "Store Owner",
+      "walletBalance": "0",
+      "loyaltyPoints": 0,
+      "referralCode": "e27f6f2c-5144-4703-8238-b57192400ac6",
+      "referredBy": null
+    }
+  },
+  {
+    "id": "2d3bd3e8-bd1e-4a83-ada4-f030215fddc7",
+    "email": "visitor@viscart.com",
+    "password": "$2b$10$hJJtCvXvxlliuFfPCGJwU.DLpLnc/KP24ajgo/Xgggi87LyntsKnO",
+    "phone": null,
+    "role": "CUSTOMER",
+    "avatar": null,
+    "isActive": true,
+    "isEmailVerified": true,
+    "twoFactorSecret": null,
+    "is2faEnabled": false,
+    "createdAt": "2026-07-25T15:32:43.648Z",
+    "updatedAt": "2026-07-25T15:32:43.648Z",
+    "profile": {
+      "id": "225bb8c5-d981-40dd-8007-094c3836d069",
+      "userId": "2d3bd3e8-bd1e-4a83-ada4-f030215fddc7",
+      "firstName": "John",
+      "lastName": "Doe",
+      "walletBalance": "0",
+      "loyaltyPoints": 0,
+      "referralCode": "cf0f2397-fc61-4173-ae5c-887bc8de786a",
+      "referredBy": null
+    }
+  }
+]
+
+Stores in DB:
+[
+  {
+    "id": "49f50068-0978-4eac-b014-1d638907de78",
+    "ownerId": "04d23c4e-4115-45f6-b40c-2cc6ba2ebe92",
+    "name": "Apex Goods Store",
+    "slug": "apex-goods",
+    "description": "Your premier destination for high-end electronics and audio gear.",
+    "banner": "https://images.unsplash.com/photo-1557683316-973673baf926?w=800&h=300&fit=crop",
+    "logo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&h=120&fit=crop",
+    "isVerified": true,
+    "rating": 4.8,
+    "theme": null,
+    "createdAt": "2026-07-25T15:32:43.654Z",
+    "updatedAt": "2026-07-25T15:32:43.654Z"
+  }
+]
+
+Categories in DB:
+[
+  {
+    "id": "57f4c572-ab42-4870-b9e2-48fb445c855e",
+    "name": "Electronics",
+    "slug": "electronics",
+    "description": "All kinds of gadgets",
+    "image": null,
+    "parentId": null,
+    "createdAt": "2026-07-25T15:32:43.660Z"
+  },
+  {
+    "id": "fd9cc6f2-b8e3-4a07-bd31-59779d8f11e8",
+    "name": "Audio & Sound",
+    "slug": "audio",
+    "description": "Headphones, Speakers and Earbuds",
+    "image": null,
+    "parentId": "57f4c572-ab42-4870-b9e2-48fb445c855e",
+    "createdAt": "2026-07-25T15:32:43.662Z"
+  },
+  {
+    "id": "81fe97da-4533-4759-b6a2-7a2e13ee97d4",
+    "name": "Smartphones",
+    "slug": "smartphones",
+    "description": "Mobile phones and handhelds",
+    "image": null,
+    "parentId": "57f4c572-ab42-4870-b9e2-48fb445c855e",
+    "createdAt": "2026-07-25T15:32:43.664Z"
+  },
+  {
+    "id": "2c1534e2-554b-47e3-b426-4204babae1ce",
+    "name": "Laptops",
+    "slug": "laptops",
+    "description": "Workstations and notebooks",
+    "image": null,
+    "parentId": "57f4c572-ab42-4870-b9e2-48fb445c855e",
+    "createdAt": "2026-07-25T15:32:43.666Z"
+  }
+]
+
+Products in DB:
+[
+  {
+    "id": "d32f70dc-4581-46fd-896c-4ec9f77dcf10",
+    "name": "MacBook Pro 16\" M4 Max",
+    "slug": "macbook-pro-16-m4-max",
+    "description": "The ultimate production workstation laptop featuring the groundbreaking Apple M4 Max system-on-chip.",
+    "price": "349900",
+    "compareAtPrice": "359900",
+    "sku": "AP-MBP16-M4M-48-1TB",
+    "barcode": null,
+    "stock": 15,
+    "isApproved": true,
+    "isActive": true,
+    "storeId": "49f50068-0978-4eac-b014-1d638907de78",
+    "categoryId": "2c1534e2-554b-47e3-b426-4204babae1ce",
+    "brandId": "58880595-786b-4c06-8ba5-f79271848dc5",
+    "createdAt": "2026-07-25T15:32:43.680Z",
+    "updatedAt": "2026-07-25T15:32:43.680Z"
+  },
+  {
+    "id": "45df3640-8546-48d3-83bc-430babb6b76d",
+    "name": "iPhone 16 Pro Max",
+    "slug": "iphone-16-pro-max",
+    "description": "The latest flagship Apple iPhone with titanium design, advanced cameras, and supercharged A18 Pro chip.",
+    "price": "144900",
+    "compareAtPrice": "149900",
+    "sku": "AP-IP16PM-256-TI",
+    "barcode": null,
+    "stock": 50,
+    "isApproved": true,
+    "isActive": true,
+    "storeId": "49f50068-0978-4eac-b014-1d638907de78",
+    "categoryId": "81fe97da-4533-4759-b6a2-7a2e13ee97d4",
+    "brandId": "58880595-786b-4c06-8ba5-f79271848dc5",
+    "createdAt": "2026-07-25T15:32:43.668Z",
+    "updatedAt": "2026-07-25T15:32:43.668Z"
+  },
+  {
+    "id": "37463c59-e423-486b-bc8c-5a332b9f6d58",
+    "name": "Sony WH-1000XM5",
+    "slug": "sony-wh1000xm5",
+    "description": "Industry-leading noise cancelling wireless headphones with exceptional sound clarity and 30-hour battery life.",
+    "price": "29990",
+    "compareAtPrice": "34990",
+    "sku": "SN-WH5-BLK",
+    "barcode": null,
+    "stock": 120,
+    "isApproved": true,
+    "isActive": true,
+    "storeId": "49f50068-0978-4eac-b014-1d638907de78",
+    "categoryId": "fd9cc6f2-b8e3-4a07-bd31-59779d8f11e8",
+    "brandId": "0f513b2f-12ea-4f78-8ad3-abbff5176732",
+    "createdAt": "2026-07-25T15:32:43.675Z",
+    "updatedAt": "2026-07-25T15:32:43.675Z"
+  }
+]
+

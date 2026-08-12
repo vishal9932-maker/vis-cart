@@ -1,0 +1,178 @@
+version: '3.8'
+
+services:
+  # Database
+  postgres:
+    image: postgres:16-alpine
+    container_name: novacart-db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: novacart
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  mysql:
+    image: mysql:8.4
+    container_name: novacart-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: novacart
+      MYSQL_USER: novacart
+      MYSQL_PASSWORD: novacart
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Cache & Search
+  redis:
+    image: redis:7-alpine
+    container_name: novacart-cache
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  elasticsearch:
+    image: elasticsearch:8.15.0
+    container_name: novacart-search
+    restart: always
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+    ports:
+      - "9200:9200"
+      - "9300:9300"
+    volumes:
+      - es_data:/usr/share/elasticsearch/data
+
+  # Backend Services
+  fastapi-backend:
+    build:
+      context: ./backend-fastapi
+      dockerfile: Dockerfile
+    container_name: novacart-fastapi
+    restart: always
+    environment:
+      - DATABASE_URL=mysql+aiomysql://novacart:novacart@mysql:3306/novacart
+      - REDIS_URL=redis://redis:6379
+      - ELASTICSEARCH_URL=http://elasticsearch:9200
+      - SECRET_KEY=nova-cart-super-secret-key-2026
+      - CORS_ORIGINS=["http://localhost:3000","http://localhost:3001","http://frontend:3000"]
+    ports:
+      - "8000:8000"
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  node-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: novacart-node-api
+    restart: always
+    environment:
+      - PORT=5000
+      - NODE_ENV=production
+      - DATABASE_URL=postgresql://postgres:postgres@postgres:5432/novacart?schema=public
+      - REDIS_URL=redis://redis:6379
+    ports:
+      - "5000:5000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  ai-services:
+    build:
+      context: ./ai-services
+      dockerfile: Dockerfile
+    container_name: novacart-ai
+    restart: always
+    ports:
+      - "6000:6000"
+    depends_on:
+      - redis
+
+  realtime-service:
+    build:
+      context: ./realtime-service
+      dockerfile: Dockerfile
+    container_name: novacart-realtime
+    restart: always
+    environment:
+      - PORT=4000
+      - REDIS_URL=redis://redis:6379
+    ports:
+      - "4000:4000"
+    depends_on:
+      - redis
+
+  # Frontend
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: novacart-client
+    restart: always
+    environment:
+      - PORT=3000
+      - NEXT_PUBLIC_API_URL=http://localhost:5000/api/v1
+      - NEXT_PUBLIC_FASTAPI_URL=http://localhost:8000/api/v1
+      - NEXT_PUBLIC_AI_SERVICE_URL=http://localhost:6000/api/ai
+      - NEXT_PUBLIC_REALTIME_URL=http://localhost:4000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - fastapi-backend
+      - node-backend
+      - ai-services
+
+  # Reverse Proxy
+  nginx:
+    image: nginx:alpine
+    container_name: novacart-nginx
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/sites:/etc/nginx/sites-enabled:ro
+    depends_on:
+      - frontend
+      - fastapi-backend
+      - node-backend
+      - ai-services
+      - realtime-service
+
+volumes:
+  postgres_data:
+  mysql_data:
+  redis_data:
+  es_data:

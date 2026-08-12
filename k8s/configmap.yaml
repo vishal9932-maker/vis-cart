@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: novacart-config
+  namespace: novacart
+data:
+  DATABASE_URL: "postgresql://postgres:postgres@postgres-service:5432/novacart?schema=public"
+  REDIS_URL: "redis://redis-service:6379"
+  ELASTICSEARCH_URL: "http://elasticsearch-service:9200"
+  CORS_ORIGINS: '["https://novacart.com","https://www.novacart.com"]'
+  JWT_EXPIRES_IN: "7d"

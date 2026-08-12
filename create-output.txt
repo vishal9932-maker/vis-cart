@@ -1,0 +1,56 @@
+﻿{
+    "status":  "success",
+    "product":  {
+                    "id":  "292efae6-72f1-433f-8236-f228a85b3a3a",
+                    "name":  "Test API Product",
+                    "slug":  "test-api-product-1785301289810",
+                    "description":  "API Desc",
+                    "price":  "12000",
+                    "compareAtPrice":  null,
+                    "sku":  "API-SKU-999",
+                    "barcode":  null,
+                    "stock":  15,
+                    "isApproved":  true,
+                    "isActive":  true,
+                    "storeId":  "49f50068-0978-4eac-b014-1d638907de78",
+                    "categoryId":  "05b21156-7c17-4b9b-8bed-10ef22e94ee9",
+                    "brandId":  null,
+                    "createdAt":  "2026-07-29T05:01:29.814Z",
+                    "updatedAt":  "2026-07-29T05:01:29.814Z",
+                    "category":  {
+                                     "id":  "05b21156-7c17-4b9b-8bed-10ef22e94ee9",
+                                     "name":  "Mobiles",
+                                     "slug":  "mobiles",
+                                     "description":  null,
+                                     "image":  null,
+                                     "parentId":  null,
+                                     "createdAt":  "2026-07-29T05:01:29.799Z"
+                                 },
+                    "brand":  null,
+                    "store":  {
+                                  "id":  "49f50068-0978-4eac-b014-1d638907de78",
+                                  "ownerId":  "04d23c4e-4115-45f6-b40c-2cc6ba2ebe92",
+                                  "name":  "Apex Goods Store",
+                                  "slug":  "apex-goods",
+                                  "description":  "Your premier destination for high-end electronics and audio gear.",
+                                  "banner":  "https://images.unsplash.com/photo-1557683316-973673baf926?w=800\u0026h=300\u0026fit=crop",
+                                  "logo":  "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120\u0026h=120\u0026fit=crop",
+                                  "isVerified":  true,
+                                  "rating":  4.8,
+                                  "theme":  null,
+                                  "createdAt":  "2026-07-25T15:32:43.654Z",
+                                  "updatedAt":  "2026-07-25T15:32:43.654Z"
+                              },
+                    "images":  [
+                                   {
+                                       "id":  "8e8a19bd-795d-445c-b54e-2ef3acc40f6a",
+                                       "productId":  "292efae6-72f1-433f-8236-f228a85b3a3a",
+                                       "url":  "https://example.com/image.jpg",
+                                       "order":  0
+                                   }
+                               ],
+                    "variants":  [
+
+                                 ]
+                }
+}

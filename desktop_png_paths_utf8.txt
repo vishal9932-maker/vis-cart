@@ -1,0 +1,83 @@
+﻿C:\Users\vishal6385\Desktop\jarvis ai\reference_jarvis\images\face-600x900.png
+C:\Users\vishal6385\Desktop\jarvis ai\reference_jarvis\images\location.png
+C:\Users\vishal6385\Desktop\jarvis ai\reference_jarvis\images\photo.png
+C:\Users\vishal6385\Desktop\jarvis ai\reference_jarvis\images\pytube.png
+C:\Users\vishal6385\Desktop\jarvis ai\reference_jarvis\images\Screenshot (138).png
+C:\Users\vishal6385\Desktop\jarvis ai\screenshots\screenshot_20260713_102510.png
+C:\Users\vishal6385\Desktop\jarvis ai\screenshots\screenshot_20260716_100157.png
+C:\Users\vishal6385\Desktop\jarvis ai\screenshots\screenshot_20260716_100315.png
+C:\Users\vishal6385\Desktop\jarvis ai\screenshots\screenshot_20260716_100500.png
+C:\Users\vishal6385\Desktop\mo pic\1769413598657.png
+C:\Users\vishal6385\Desktop\mo pic\1774454360291.png
+C:\Users\vishal6385\Desktop\mo pic\1774454412189.png
+C:\Users\vishal6385\Desktop\mo pic\1774454562662.png
+C:\Users\vishal6385\Desktop\mo pic\1776350163107.png
+C:\Users\vishal6385\Desktop\mo pic\file_0000000043fc71fd85990993529f9d27.png
+C:\Users\vishal6385\Desktop\mo pic\file_000000004830720bb93b5254e1c7c628.png
+C:\Users\vishal6385\Desktop\mo pic\file_0000000072547206ad1d9f63142a78d5.png
+C:\Users\vishal6385\Desktop\mo pic\file_000000009350720b8039728db7639cfc.png
+C:\Users\vishal6385\Desktop\mo pic\file_00000000b830720bba9dd28db7194768.png
+C:\Users\vishal6385\Desktop\mo pic\IMG_20260325_222823.png
+C:\Users\vishal6385\Desktop\mo pic\IMG_20260518_082350.png
+C:\Users\vishal6385\Desktop\mus\gv prakash\gv prakash.png
+C:\Users\vishal6385\Desktop\mus\login img.png
+C:\Users\vishal6385\Desktop\mz gd ai\backend\app\uploads\student_b0fb84e1-f85f-4dd2-bd29-ff7d3b8df1b5_23e0056e.png
+C:\Users\vishal6385\Desktop\mz gd ai\backend\app\uploads\student_b0fb84e1-f85f-4dd2-bd29-ff7d3b8df1b5_409458fd.png
+C:\Users\vishal6385\Desktop\mz gd ai\backend\app\uploads\student_b0fb84e1-f85f-4dd2-bd29-ff7d3b8df1b5_61157580.png
+C:\Users\vishal6385\Desktop\mz gd ai\backend\app\uploads\student_b0fb84e1-f85f-4dd2-bd29-ff7d3b8df1b5_ac0b4050.png
+C:\Users\vishal6385\Desktop\mz gd ai\backend\app\uploads\student_b0fb84e1-f85f-4dd2-bd29-ff7d3b8df1b5_b24de633.png
+C:\Users\vishal6385\Desktop\mz gd ai\backend\app\uploads\student_b0fb84e1-f85f-4dd2-bd29-ff7d3b8df1b5_f5a24ba0.png
+C:\Users\vishal6385\Desktop\mz gd ai\backend\uploads\student_b0fb84e1-f85f-4dd2-bd29-ff7d3b8df1b5_27b5772d.png
+C:\Users\vishal6385\Desktop\mz gd ai\backend\uploads\student_b0fb84e1-f85f-4dd2-bd29-ff7d3b8df1b5_d858ba43.png
+C:\Users\vishal6385\Desktop\mz gd ai\backend\uploads\student_b0fb84e1-f85f-4dd2-bd29-ff7d3b8df1b5_ecce9df8.png
+C:\Users\vishal6385\Desktop\mz gd ai\frontend\src\assets\hero.png
+C:\Users\vishal6385\Desktop\sk construction\public\services\Architecture Planning.png
+C:\Users\vishal6385\Desktop\sk construction\public\services\Commercial Buildings.png
+C:\Users\vishal6385\Desktop\sk construction\public\services\Renovation.png
+C:\Users\vishal6385\Desktop\sk construction\public\services\Structural Engineering.png
+C:\Users\vishal6385\Desktop\sk construction\sevice image\Architecture Planning.png
+C:\Users\vishal6385\Desktop\sk construction\sevice image\Commercial Buildings.png
+C:\Users\vishal6385\Desktop\sk construction\sevice image\Renovation.png
+C:\Users\vishal6385\Desktop\sk construction\sevice image\Structural Engineering.png
+C:\Users\vishal6385\Desktop\sk construction\src\assets\hero.png
+C:\Users\vishal6385\Desktop\vis portfolio\assets\construction-BJeaixDN.png
+C:\Users\vishal6385\Desktop\vis portfolio\assets\interior work-BZXUMgZS.png
+C:\Users\vishal6385\Desktop\vis portfolio\assets\jarvis ai-Diq_TKRB.png
+C:\Users\vishal6385\Desktop\vis portfolio\assets\music website-CCZ5Ovuh.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\guvi_full_stack.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\guvi_programming.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\guvi_web_dev.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\HCL GUVI Certification - 127892d7BYf108V1sw (1).png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\HCL GUVI Certification - 715UmN91g77T66z9t0.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\HCL GUVI Certification - 71etRDc19L141772uX (6).png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\hp_ai_beginners.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\hp_critical_thinking.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\ibm_mysql.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\mongo_db_certificate.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\Screenshot 2026-07-17 194514.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\Screenshot 2026-07-17 194705.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\Screenshot 2026-07-17 194736.png
+C:\Users\vishal6385\Desktop\vis portfolio\certificate\Screenshot 2026-07-18 111304.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\assets\construction-BJeaixDN.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\assets\interior work-BZXUMgZS.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\assets\jarvis ai-Diq_TKRB.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\assets\music website-CCZ5Ovuh.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\certificate\guvi_full_stack.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\certificate\guvi_programming.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\certificate\guvi_web_dev.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\certificate\hp_ai_beginners.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\certificate\hp_critical_thinking.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\certificate\ibm_mysql.png
+C:\Users\vishal6385\Desktop\vis portfolio\dist\certificate\mongo_db_certificate.png
+C:\Users\vishal6385\Desktop\vis portfolio\public\certificate\guvi_full_stack.png
+C:\Users\vishal6385\Desktop\vis portfolio\public\certificate\guvi_programming.png
+C:\Users\vishal6385\Desktop\vis portfolio\public\certificate\guvi_web_dev.png
+C:\Users\vishal6385\Desktop\vis portfolio\public\certificate\hp_ai_beginners.png
+C:\Users\vishal6385\Desktop\vis portfolio\public\certificate\hp_critical_thinking.png
+C:\Users\vishal6385\Desktop\vis portfolio\public\certificate\ibm_mysql.png
+C:\Users\vishal6385\Desktop\vis portfolio\public\certificate\mongo_db_certificate.png
+C:\Users\vishal6385\Desktop\vis portfolio\src\assets\projects\construction.png
+C:\Users\vishal6385\Desktop\vis portfolio\src\assets\projects\interior work.png
+C:\Users\vishal6385\Desktop\vis portfolio\src\assets\projects\jarvis ai.png
+C:\Users\vishal6385\Desktop\vis portfolio\src\assets\projects\music website.png
+C:\Users\vishal6385\Desktop\vis portfolio\src\assets\hero.png

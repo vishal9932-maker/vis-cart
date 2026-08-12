@@ -1,0 +1,9 @@
+﻿src/controllers/productController.ts(125,67): error TS2322: Type '{ price?: { lte?: number | undefined; gte?: number | undefined; } | undefined; OR?: ({ name: { contains: string; mode: string; }; } | { description: { contains: string; mode: string; }; })[] | undefined; brand?: { ...; } | undefined; category?: { ...; } | undefined; isActive: true; }' is not assignable to type 'ProductWhereInput'.
+  Types of property 'OR' are incompatible.
+    Type '({ name: { contains: string; mode: string; }; } | { description: { contains: string; mode: string; }; })[] | undefined' is not assignable to type 'ProductWhereInput[] | undefined'.
+      Type '({ name: { contains: string; mode: string; }; } | { description: { contains: string; mode: string; }; })[]' is not assignable to type 'ProductWhereInput[]'.
+        Type '{ name: { contains: string; mode: string; }; } | { description: { contains: string; mode: string; }; }' is not assignable to type 'ProductWhereInput'.
+          Type '{ name: { contains: string; mode: string; }; }' is not assignable to type 'ProductWhereInput'.
+            Types of property 'name' are incompatible.
+              Object literal may only specify known properties, and 'mode' does not exist in type 'StringFilter<"Product">'.
+src/controllers/searchController.ts(104,36): error TS2353: Object literal may only specify known properties, and 'mode' does not exist in type 'StringFilter<"Product">'.

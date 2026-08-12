@@ -1,0 +1,61 @@
+﻿
+> frontend@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.11 (Turbopack)
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 6.1s
+  Running TypeScript ...
+node.exe : Failed to type 
+check.
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (Faile  
+  d to type check.:String   
+ ) [], RemoteException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+
+./src/app/page.tsx:94:11
+Type error: Type '{ 
+productSlug: string; 
+onNavigate: (page: string) 
+=> void; onAddToCart: 
+(product: any) => void; 
+onAddCompare: (product: 
+any) => void; }' is not 
+assignable to type 
+'IntrinsicAttributes & 
+ProductDetailsProps'.
+  Property 'onAddToCart' 
+does not exist on type 
+'IntrinsicAttributes & 
+ProductDetailsProps'.
+
+  [90m92 |[0m           
+productSlug={slug}
+  [90m93 |[0m           
+onNavigate={handleNavigate}
+[31m[1m>[0m [90m94 
+|[0m           onAddToCart=
+{handleAddToCart}
+  [90m   |[0m           
+[31m[1m^[0m
+  [90m95 |[0m           on
+AddCompare={handleAddCompare
+}
+  [90m96 |[0m         />
+  [90m97 |[0m       );
+Next.js build worker exited 
+with code: 1 and signal: 
+null
+

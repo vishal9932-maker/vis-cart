@@ -1,0 +1,18 @@
+{
+    "name": "novacart-realtime",
+    "version": "1.0.0",
+    "description": "Real-time services for NovaCart - WebSocket, notifications, live tracking",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "node --watch src/index.js"
+    },
+    "dependencies": {
+        "socket.io": "^4.8.3",
+        "express": "^5.2.1",
+        "cors": "^2.8.6",
+        "redis": "^4.7.0",
+        "dotenv": "^16.4.5",
+        "node-cron": "^3.0.3"
+    }
+}
