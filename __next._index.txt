@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+3:I[39756,["/vis-cart/_next/static/chunks/256whwvw_y7jv.js"],"default"]
+4:I[37457,["/vis-cart/_next/static/chunks/256whwvw_y7jv.js"],"default"]
+:HL["/vis-cart/_next/static/chunks/0td77fe1x17gm.css","style"]
+2:T46a,
+              if ('serviceWorker' in navigator) {
+                window.addEventListener('load', async () => {
+                  const hostname = window.location.hostname;
+                  const isLocalhost = hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '0.0.0.0' || hostname === '[::1]';
+                  const isSecure = window.location.protocol === 'https:';
+
+                  if (!isSecure || isLocalhost) {
+                    try {
+                      const registrations = await navigator.serviceWorker.getRegistrations();
+                      await Promise.all(registrations.map((registration) => registration.unregister()));
+                    } catch (error) {
+                      console.warn('Service worker cleanup skipped', error);
+                    }
+                    return;
+                  }
+
+                  try {
+                    await navigator.serviceWorker.register('/sw.js');
+                  } catch (error) {
+                    console.warn('Service worker registration skipped', error);
+                  }
+                });
+              }
+            0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/vis-cart/_next/static/chunks/0td77fe1x17gm.css","precedence":"next"}],["$","script","script-0",{"src":"/vis-cart/_next/static/chunks/256whwvw_y7jv.js","async":true}]],["$","html",null,{"lang":"en","className":"h-full antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://images.unsplash.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://images.unsplash.com"}],["$","link",null,{"rel":"manifest","href":"/manifest.json"}],["$","meta",null,{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta",null,{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta",null,{"name":"mobile-web-app-capable","content":"yes"}],["$","link",null,{"rel":"apple-touch-icon","href":"/icons/icon-192x192.png"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Store\",\"name\":\"NovaCart\",\"url\":\"https://novacart.com\",\"description\":\"Premium AI-powered multi-vendor marketplace\",\"image\":\"https://novacart.com/og-image.png\",\"sameAs\":[\"https://facebook.com/novacart\",\"https://twitter.com/novacart\",\"https://instagram.com/novacart\"],\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"IN\"}}"}}]]}],["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"T4okwbPyrz6D2jaBbyq3y"}
